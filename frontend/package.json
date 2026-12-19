@@ -39,7 +39,7 @@
     "@types/lodash": "4.17.28",
     "@types/lodash-es": "4.17.12",
     "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "eslint": "10.17.0",
     "eslint-config-next": "16.5.1",
