@@ -45,7 +45,7 @@
     "eslint-config-next": "16.5.2",
     "postcss": "8.5.35",
     "tailwindcss": "4.3.5",
-    "turbo": "2.11.15"
+    "turbo": "2.11.16"
   },
   "prettier": {
     "tabWidth": 2,
